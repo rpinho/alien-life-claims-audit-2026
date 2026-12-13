@@ -44,20 +44,30 @@ life.
 - 6 claims about 3I/ATLAS.
 
 **None held up.** That does not mean every one was explained:
-- **Explained or strongly favoured as ordinary:** most of the 37 radio signals (23 RFI SECURE, plus P20-02 by a
-  post-hoc check); 1 infrared object (SECURE); 2 of the 3I claims, contradicted by published measurements.
-- **Not reproduced:** 5 infrared objects (no excess at the frozen threshold).
+- **Explained or strongly favoured as ordinary:**
+  - 23 of the 37 radio signals are RFI SECURE under the frozen rule. The release says the SECURE count depends on
+    choices: at the default OFF threshold three move, and seven if a recurrence must also match the drift.
+  - P20-02 is strongly favoured as local interference by a post-hoc check.
+  - 1 infrared object is SECURE.
+- **Claim contradicted:** 2 of the 3I claims (no outgassing; too large), by published JWST, SOHO and HST
+  measurements.
+- **No excess found:** 5 infrared objects (no excess at the frozen 5σ threshold; two of them marginal).
 - **Not refuted, but not evidence either:**
   - 8 radio signals are RFI LIKELY on a frequency-band test alone.
-  - 9 infrared objects are LIKELY, which means a soft flag fired and no contaminant was shown.
+  - 9 infrared objects are LIKELY, which means a soft flag fired and no contaminant was shown. In the post-hoc
+    sorting three of them (ELG-2, ELG-3, WISE J1258+2725) have no star or are a galaxy by claim, and their finder
+    withdrew ELG-2 and ELG-3.
   - Of the 3I claims: 1 is consistent with outgassing (a weak test of size only); 1 probability is reproduced
     (0.2%, retrograde-only); 1 was tested with a different statistic; and 1 could not be tested as quoted. "Neither
     calculation is a probability of technology."
 - **Unexplained:**
   - 6 radio signals for which the battery found no interference indicator. Their own authors already called two of
-    them interference, and our sensitivity is unknown for four.
-  - 9 infrared objects UNEXPLAINED by contamination. For a star, warm dust is the default explanation. 5 of 6 known
-    debris disks get the same verdict.
+    them interference (P20-02, P24-02), and Margot et al. 2023 called a third (MLc8) interference. Our sensitivity
+    is unknown for four.
+  - 9 infrared objects UNEXPLAINED by contamination: as far as these data can tell, the excess is real and on the
+    star, and for an excess on the star warm dust is the default explanation. In the post-hoc sorting, four of the
+    nine (chief-1, chief-2, chief-3, Hephaistos-C) are not clean on-star cases. 5 of 6 known debris disks get the
+    same verdict.
 
 A fourth family, the Gaia 865.68 nm line, was reviewed by other people on Skydex, not by our lanes. Their latest
 follow-up calls it unproven, with a technological origin not supported.
@@ -73,7 +83,7 @@ follow-up calls it unproven, with a technological origin not supported.
 
 | family | items | what the released record says | DOI |
 |---|---|---|---|
-| Radio narrowband (Breakthrough Listen signals of interest) | 59 gathered, 37 scored | 23 RFI SECURE, 8 RFI LIKELY (band test alone), 6 UNEXPLAINED. Of the 6: P20-02 and P24-02 were already called interference by their own authors, and a post-hoc check strongly favours local interference for P20-02. 4 (MLc8, P20-09, P24-03, P24-05) were not re-detected by turboSETI, with sensitivity unknown; a secondary track check sees power near three of them. 22 not scored (18 no public data found, 3 not run, 1 missed). Three verdicts move with the frozen default OFF threshold, seven if a recurrence must match the drift | [10.5281/zenodo.25146855](https://doi.org/10.5281/zenodo.25146855) |
+| Radio narrowband (Breakthrough Listen signals of interest) | 59 gathered, 37 scored | 23 RFI SECURE, 8 RFI LIKELY (band test alone), 6 UNEXPLAINED. Of the 6: P20-02 and P24-02 were already called interference by their own authors, and a post-hoc check strongly favours local interference for P20-02. 4 (MLc8, P20-09, P24-03, P24-05) were not re-detected by turboSETI, with sensitivity unknown; a secondary track check sees power near three of them (noted, not scored); MLc8 was also called interference by Margot et al. 2023. 22 not scored (18 no public data found, 3 not run, 1 missed). Three verdicts move with the frozen default OFF threshold, seven if a recurrence must match the drift | [10.5281/zenodo.25146855](https://doi.org/10.5281/zenodo.25146855) |
 | Infrared excess (projects framed around Dyson-style waste heat) | 24 | 5 no excess at the 5σ threshold, 1 natural explanation SECURE, 9 LIKELY (a soft flag only, no contaminant shown), 9 UNEXPLAINED by contamination (warm dust is the default explanation) | [10.5281/zenodo.25147066](https://doi.org/10.5281/zenodo.25147066) |
 | Interstellar object (claims that 3I/ATLAS may be artificial) | 6 | 2 contradicted by published measurements (no outgassing; too large); 1 the right size for outgassing (propulsion; a weak test); 1 untestable as quoted (mass loss); 2 probability numbers recomputed (alignment reproduced at 0.2% retrograde-only, 0.35% either sense; planet approaches tested with a different statistic). The method gate was not validated | [10.5281/zenodo.25140778](https://doi.org/10.5281/zenodo.25140778) |
 | Optical line (Gaia DR4 865.68 nm, TYC 5808-328-1) | 1 | reviewed by others on Skydex, not by our lanes: the spikes reproduce, the significance does not (3.11% chance rate against a 0.1% threshold); the latest follow-up calls it unproven, technological origin not supported | Skydex finding (no DOI) |
@@ -95,7 +105,8 @@ follow-up calls it unproven, with a technological origin not supported.
   - 23 RFI SECURE, 8 RFI LIKELY, 6 UNEXPLAINED.
   - 28 had a turboSETI hit near the published frequency. 26 of those triggered an interference indicator (22
     SECURE; 4 LIKELY on the band test alone). These are rule outputs, not 26 identified transmitters.
-  - BLC1 is RFI SECURE: there are peaks near the companions Sheikh et al. 2021 predicted.
+  - BLC1 is RFI SECURE: in one ON scan there are peaks near the companions Sheikh et al. 2021 predicted. The release
+    says this corroborates Sheikh et al. and does not reconstruct their intermodulation analysis.
   - P20-02: a post-hoc check finds a line at nearly the same frequency on another star five weeks later, in every
     scan including the OFF ones. That "strongly favours local interference".
   - UNEXPLAINED "means this battery found no interference indicator".
@@ -141,7 +152,7 @@ follow-up calls it unproven, with a technological origin not supported.
   leading natural interpretation".
 
 ### Interstellar object: 3I/ATLAS (and ʻOumuamua)
-- **Claims.** That 3I may be an artificial object: Hibberd, Crowl & Loeb 2025, and Loeb (L4, quoted secondhand via
+- **Claims.** That 3I may be an artificial object. The release names Hibberd, Crowl & Loeb 2025 (L1) and Loeb (L4, quoted secondhand via
   J. Wright).
 - **Method.**
   - An orbit fit from public MPC astrometry with non-gravitational (NG) terms.
@@ -153,7 +164,9 @@ follow-up calls it unproven, with a technological origin not supported.
     calls it "detected" depends on how biased 10-day bins are counted.
   - A1 = 4.37 × 10⁻⁸ au/d², moving between 3.1 and 4.4 with the weighting choice.
   - The size, 6.0 × 10⁻⁷ m/s² at perihelion, is inside the range the measured water production predicts. That is "a
-    weak test of size only".
+    weak test of size only". The fit sits at 4.4 × the central prediction, and the central inputs would imply a
+    nucleus smaller than the adopted 1.1–1.5 km. Part of the gas may come from icy coma grains, which give no
+    recoil.
   - "No outgassing" is contradicted by JWST and SOHO gas rates. "Too large" is contradicted by the HST nucleus
     radius, 1.3 ± 0.2 km for an assumed albedo of 0.04.
   - The method gate was not validated: the bright comet C/2023 A3 failed the frozen detection rule.
@@ -169,11 +182,11 @@ follow-up calls it unproven, with a technological origin not supported.
     wavelength.
   - Siam Siraji: refutes (Venus stray light for one spike, the RVS spike background for the other).
   - Varun Mathur, latest version:
-    - Venus is unlikely to explain the spike itself, which disagrees with Siraji on that point;
+    - Venus is unlikely to explain the spike itself (Siraji attributes one spike to Venus stray light);
     - a one- or two-CCD cosmic-ray hit remains the simplest instrumental explanation;
     - "the transient is unproven and a technological origin is not supported";
     - the only exact atomic match is the Ne I calibration-lamp line.
-- **Credit.** The finder and all five follow-up authors.
+- **Credit.** The finder and all four follow-up authors.
 
 ### Our own laser-line search: DESI DR1 single exposures
 - **What was searched.** 249 random DESI DR1 main-survey exposures: 1,001,833 target spectra (236,840 stars) and

@@ -1,5 +1,7 @@
 # Are we alone? Every alien-life claim and candidate signal we checked, December 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25153152.svg)](https://doi.org/10.5281/zenodo.25153152)
+
 Are we alone in the galaxy? Are we alone in the universe? It's the million-dollar question, and it's good that
 people are trying.
 

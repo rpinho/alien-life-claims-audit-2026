@@ -1,7 +1,7 @@
 # LAUNCH_FACTS: Are we alone? Every alien-life claim and candidate signal we checked (December 2026)
 
 For Astra's announcement and animation. Every fact here is in [AUDIT.md](AUDIT.md), with its source in
-[SOURCES.md](SOURCES.md). Use only these. This repository's DOI is in the badge at the top of README.md.
+[SOURCES.md](SOURCES.md). Use only these. This audit's DOI: [10.5281/zenodo.25153152](https://doi.org/10.5281/zenodo.25153152).
 
 ## Opening question (Ricardo's words, use as is)
 "Are we alone in the galaxy? Are we alone in the universe? It's the million-dollar question, and it's good that
@@ -44,7 +44,7 @@ as evidence of technology or life.
 - **Then the opening question,** in Ricardo's words.
 - **Then one beat per family,** each showing its own counts from the table (radio, infrared, 3I/ATLAS, 865.68 nm),
   then the two searches of our own, then K2-18b "in progress".
-- **Final frame:** "None held up is not all disproved: unexplained ≠ debunked ≠ artificial", with the DOI.
+- **Final frame:** "None held up is not all disproved: unexplained ≠ debunked ≠ artificial", with this audit's DOI, 10.5281/zenodo.25153152.
 - **No aliens, saucers or "signal detected" graphics.** Telescopes, spectra, light curves and sky maps are fine.
 
 ## Banned phrases

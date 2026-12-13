@@ -37,6 +37,8 @@ Commit baab0047c0cd943de7fc061ccd7605c91a110f53 (2026-12-13).
   ELG-2 and ELG-3.
 - The 2026-12-13 audit erratum in `paper/manuscript.md` is quoted in the infrared scorecard's `claims/source_notes.md`
   (commit e7979ca): ELG-1 is retained as a warm debris-disk candidate, "not a Dyson sphere".
+- `ELG-4_GaiaDR4_1227155036451758208/README.md` (at both baab004 and e7979ca): "A warm circumstellar debris disk is the
+  leading natural interpretation."
 
 ## K2-18b DMS/DMDS re-analysis (our seti-bio-iso lane, Check A)
 Not released when this audit was written (2026-12-13). No result is quoted here.
