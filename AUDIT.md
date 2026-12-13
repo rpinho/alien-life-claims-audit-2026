@@ -111,7 +111,7 @@ follow-up calls it unproven, with a technological origin not supported.
   - Farouk Elghamry (pharaouk): ELG-1–5.
   - Paul Barbaste: Hestia-1, whose finder favours natural dust, and Hestia-2.
   - Suazo et al. 2024 (MNRAS 531, 695): Hephaistos A–J.
-  - Tim Lehmann, who attributes the object to a background galaxy.
+  - Tim Lehmann, who calls the object a false positive.
   - Sahin Torlakcik / Dyson Atlas: CoRoT-102631100.
   - chiefofautism: four stars and WISE J1258+2725, relayed from posts on X. Their technosignature framing is not
     verified, because the posts were not read.
@@ -133,7 +133,7 @@ follow-up calls it unproven, with a technological origin not supported.
 - **Post hoc.**
   - For ELG-1, ELG-4 and Hestia-2 nothing in the battery found a contaminant. ELG-4 and Hestia-2 are saturated in
     Legacy optical, so the residual-image check is uninformative for them.
-  - The Lehmann object, one of the 9 UNEXPLAINED, has an unmodelled extended source in the Legacy residual image.
+  - The Lehmann object, one of the 9 UNEXPLAINED, has an unmodelled galaxy in the Legacy residual image.
     The release's prediction that it would show as a galaxy blend failed, because that galaxy is missing from the
     Legacy catalogue.
 - **The claimant's own revisions.** pharaouk withdrew ELG-2 and ELG-3, and now describes ELG-1 as a warm

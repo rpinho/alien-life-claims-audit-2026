@@ -18,6 +18,11 @@ External records are in `sources/EXTERNAL.md`.
 | DESI: 249 exposures; 1,001,833 target spectra (236,840 stars); 159,819 sky fibers; 81 lines on 80 stars vs ~19; 4 repeating lines; "No compelling evidence of a technosignature"; "We do not call them laser candidates" | `desi-laser-line-search-2026/README.md` |
 | DESI sensitivity: 90% from 3.2 × 10⁻¹⁶ erg/s/cm²; about a third survive; 2.0–3.6 MW at the median 586 pc; 21–120 kW within 100 pc; R ≈ 2,000–5,000 | `desi-laser-line-search-2026/REPORT.md` §3, §4, §7 |
 | ZTF: 7,568,652,529 rows; ≥ 1 mag in two bands for ≥ 10 d; \|b\| ≥ 10°; 45,722 stars; ZTF21aatsofn numbers; 103 explained; completeness 77–98%, about half for r < 18; "Do not say ... megastructure" | `deep-dimmers-ztf-2026/README.md`, `LAUNCH_FACTS.md` |
+| Radio: 4 of 26 LIKELY on band test alone; "all eight ... band test alone"; secondary track check sees power near three; three / seven verdicts move; ON-only grid (run A); authors' interference calls (Enriquez, Price, Painter "likely RFI"; Margot five of Ma's eight) | `breakthrough-listen-soi-rfi-battery-2026/README.md`; `REPORT.md` §1 (lines 18–29), §4 (lines 130–141), §6 |
+| Infrared: Hestia-1 finder favours natural dust, Lehmann finder calls it a false positive, unmodelled galaxy in residual; saturation; code not frozen and D7 after the verdict; conflict of interest (#113); 0/20 "not a clean hold-out" | infrared `REPORT.md` lines 11–12, §4; `README.md` lines 35–58; `LAUNCH_FACTS.md` items 6, 8; `AMENDMENTS.md` D4, D7 |
+| 3I: detection call depends on bin counting; HST radius 1.3 ± 0.2 km at albedo 0.04 | `interstellar-orbit-check/REPORT.md` line 21, §3, §5.2 (line 180) |
+| DESI: one of four repeating lines marginal | `desi-laser-line-search-2026/README.md` line 27 |
+| ZTF: yearly median g 0.56–1.30 mag below baseline; single points 2.4 (g), 2.8 (r) | `deep-dimmers-ztf-2026/REPORT.md` lines 17–19 |
 | 865.68 nm claim and follow-ups (3.11%, 3.09%, 4.73–10.3%, Siraji refutes, Mathur "unproven ... not supported", Ne I) | `EXTERNAL.md` (Skydex commit ad10a76) |
 | K2-18b: in progress, not released | `EXTERNAL.md` |
 | "Not peer-reviewed"; AI agents under Ricardo's direction; blind AI referees | each repo's README ("What this is and isn't" or equivalent) |
