@@ -1,58 +1,91 @@
-# Are we alone? An audit of every alien-life claim our open-science lanes checked, December 2026
+# Are we alone? An audit of every alien-life claim and candidate signal our open-science lanes checked, December 2026
 
-Are we alone in the galaxy? In the universe? That is the million-dollar question, and it is good that people are
-trying to answer it.
+"Are we alone in the galaxy? Are we alone in the universe? It's the million-dollar question, and it's good that
+people are trying." (Ricardo Pinho)
 
-In one week of December 2026, our open-science lanes checked published claims of radio signals, infrared waste
-heat, an artificial interstellar object and a laser line. We also ran searches of our own. This file collects every
-one of those claims in one place, with:
+In one week of December 2026, our open-science lanes checked three kinds of public item:
+- candidate radio signals;
+- infrared-excess objects framed as possible waste heat;
+- the suggestion that an interstellar object may be artificial.
+
+They also ran searches of their own. This file collects all of it in one place, with:
 - the verdict each released record gives;
 - the method used;
 - the DOI;
-- credit to the people who made the claim.
+- credit to the people who made the claim or flagged the candidate.
 
 **Rule for this file:** it adds no new analysis. Every number is taken from a released record, and each one has a
 pointer in [SOURCES.md](SOURCES.md).
 
+## Not all of these were claims of alien life
+
+- **Radio.** The 59 Breakthrough Listen signals of interest are candidates flagged by searches, not claims of alien
+  life:
+  - the authors of Enriquez 2017, Price 2020 and Painter 2024 called all their events interference (Painter: "likely
+    RFI");
+  - Margot et al. 2023 called five of Ma et al.'s eight interference.
+- **Infrared.** The 24 infrared objects were put forward in projects framed around technosignatures or Dyson-style
+  waste heat, but not every finder believed it:
+  - Hestia-1's finder favours natural dust;
+  - the Lehmann object's finder calls it a false positive (a background galaxy);
+  - the framing of five objects relayed from posts on X (chief-1…4, WISE J1258+2725) was not verified.
+- **3I/ATLAS.** The 3I/ATLAS items are claims that it *may* be an artificial object.
+
+We use "claims and candidates" for all of them.
+
 ## Answer first: none held up
 
-89 published claims were gathered by our lanes and 67 could be tested:
+**What "held up" means here:** an item held up if, after the check, it still stands as evidence of technology or
+life.
+
+89 items were gathered and 67 could be put through a check:
 - 59 radio signals of interest, of which 37 could be scored;
-- 24 infrared-excess claims;
-- 6 "artificial object" claims about 3I/ATLAS.
+- 24 infrared-excess objects;
+- 6 claims about 3I/ATLAS.
 
-**None of the 67 held up as evidence of technology or life.** Every one of them lands in one of three places:
-- an ordinary explanation was found or favoured;
-- the claimed effect was not reproduced or could not be tested;
-- or it stays unexplained in the same way known natural objects do. 5 of 6 known debris disks also get the
-  infrared verdict "UNEXPLAINED by contamination".
+**None held up.** That does not mean every one was explained:
+- **Explained or strongly favoured as ordinary:** most of the 37 radio signals (23 RFI SECURE, plus P20-02 by a
+  post-hoc check); 1 infrared object (SECURE); 2 of the 3I claims, contradicted by published measurements.
+- **Not reproduced:** 5 infrared objects (no excess at the frozen threshold).
+- **Not refuted, but not evidence either:**
+  - 8 radio signals are RFI LIKELY on a frequency-band test alone.
+  - 9 infrared objects are LIKELY, which means a soft flag fired and no contaminant was shown.
+  - Of the 3I claims: 1 is consistent with outgassing (a weak test of size only); 1 probability is reproduced
+    (0.2%, retrograde-only); 1 was tested with a different statistic; and 1 could not be tested as quoted. "Neither
+    calculation is a probability of technology."
+- **Unexplained:**
+  - 6 radio signals for which the battery found no interference indicator. Their own authors already called two of
+    them interference, and our sensitivity is unknown for four.
+  - 9 infrared objects UNEXPLAINED by contamination. For a star, warm dust is the default explanation. 5 of 6 known
+    debris disks get the same verdict.
 
-A seventh family, the Gaia 865.68 nm laser-line claim, was reviewed by other people on Skydex, not by our lanes.
-Their latest follow-up calls it unproven, with a technological origin not supported.
+A fourth family, the Gaia 865.68 nm line, was reviewed by other people on Skydex, not by our lanes. Their latest
+follow-up calls it unproven, with a technological origin not supported.
 
 **"None held up" is not "all disproved".**
-- Unexplained by contamination is not debunked.
+- Unexplained is not debunked.
 - Not re-detected is not refuted.
 - Neither is artificial.
-- Our own searches found no laser signal in a million spectra. They are limited by their own completeness, which is
-  stated below.
+- Our own laser-line search found "no compelling evidence of a technosignature" in a million DESI spectra. It also
+  left unexplained lines, and it does not claim a completeness for its whole veto chain.
 
 ## The tally
 
-| family | claims | what the released record says | DOI |
+| family | items | what the released record says | DOI |
 |---|---|---|---|
-| Radio narrowband (Breakthrough Listen signals of interest) | 59 gathered, 37 scored | 23 RFI SECURE, 8 RFI LIKELY, 6 UNEXPLAINED. Of the 6: 4 not re-detected and untestable for us, 1 (P20-02) strongly favours local interference in a post-hoc check, and 1 (P24-02) was already called interference by its authors. 22 not scored (18 no public data found, 3 not run, 1 missed) | [10.5281/zenodo.25146855](https://doi.org/10.5281/zenodo.25146855) |
-| Infrared excess (Dyson-sphere / waste-heat framed) | 24 | 5 no excess at the 5σ threshold, 1 natural explanation SECURE, 9 LIKELY (a soft flag only, no contaminant shown), 9 UNEXPLAINED by contamination (warm dust is the default explanation) | [10.5281/zenodo.25147066](https://doi.org/10.5281/zenodo.25147066) |
-| Interstellar object (3I/ATLAS "artificial object" claims) | 6 | 2 contradicted by measurements (no outgassing; too large); 1 the right size for outgassing (propulsion); 1 untestable as quoted (mass loss); 2 probability numbers recomputed (alignment reproduced at 0.2% retrograde-only, 0.35% either sense; planet approaches tested with a different statistic). "Neither calculation is a probability of technology" | [10.5281/zenodo.25140778](https://doi.org/10.5281/zenodo.25140778) |
-| Optical laser line (Gaia DR4 865.68 nm, TYC 5808-328-1) | 1 | reviewed by others on Skydex, not by our lanes: the spikes reproduce, the significance does not (3.11% chance rate against a 0.1% threshold), and the latest follow-up calls it unproven, technological origin not supported | Skydex finding (no DOI) |
-| Our own laser-line search (DESI DR1) | 1,001,833 spectra searched | "No compelling evidence of a technosignature". 4 repeating unexplained narrow lines on faint targets; not laser candidates | [10.5281/zenodo.25151007](https://doi.org/10.5281/zenodo.25151007) |
+| Radio narrowband (Breakthrough Listen signals of interest) | 59 gathered, 37 scored | 23 RFI SECURE, 8 RFI LIKELY (band test alone), 6 UNEXPLAINED. Of the 6: P20-02 and P24-02 were already called interference by their own authors, and a post-hoc check strongly favours local interference for P20-02. 4 (MLc8, P20-09, P24-03, P24-05) were not re-detected by turboSETI, with sensitivity unknown; a secondary track check sees power near three of them. 22 not scored (18 no public data found, 3 not run, 1 missed). Three verdicts move with the frozen default OFF threshold, seven if a recurrence must match the drift | [10.5281/zenodo.25146855](https://doi.org/10.5281/zenodo.25146855) |
+| Infrared excess (projects framed around Dyson-style waste heat) | 24 | 5 no excess at the 5σ threshold, 1 natural explanation SECURE, 9 LIKELY (a soft flag only, no contaminant shown), 9 UNEXPLAINED by contamination (warm dust is the default explanation) | [10.5281/zenodo.25147066](https://doi.org/10.5281/zenodo.25147066) |
+| Interstellar object (claims that 3I/ATLAS may be artificial) | 6 | 2 contradicted by published measurements (no outgassing; too large); 1 the right size for outgassing (propulsion; a weak test); 1 untestable as quoted (mass loss); 2 probability numbers recomputed (alignment reproduced at 0.2% retrograde-only, 0.35% either sense; planet approaches tested with a different statistic). The method gate was not validated | [10.5281/zenodo.25140778](https://doi.org/10.5281/zenodo.25140778) |
+| Optical line (Gaia DR4 865.68 nm, TYC 5808-328-1) | 1 | reviewed by others on Skydex, not by our lanes: the spikes reproduce, the significance does not (3.11% chance rate against a 0.1% threshold); the latest follow-up calls it unproven, technological origin not supported | Skydex finding (no DOI) |
+| Our own laser-line search (DESI DR1) | 1,001,833 spectra searched | "No compelling evidence of a technosignature". 81 unexplained lines against about 19 expected from sky fibers, concentrated in three exposures and the faintest targets. 4 lines repeat on faint targets ("we do not call them laser candidates"; one is marginal) | [10.5281/zenodo.25151007](https://doi.org/10.5281/zenodo.25151007) |
 | Our own dimming search (ZTF DR23) | 7,568,652,529 rows searched | 1 new fading star (ZTF21aatsofn), nature undetermined, needs a spectrum. Never framed by its lane as a technosignature | [10.5281/zenodo.25142129](https://doi.org/10.5281/zenodo.25142129) |
-| Biosignatures (K2-18b DMS/DMDS) | 1 | in progress; no released result | — |
+| Biosignatures (K2-18b DMS/DMDS) | 1 | listed as in progress by our seti-bio-iso lane; nothing released, nothing checked here | — |
 
-## Claim by claim
+## Item by item
 
 ### Radio: Breakthrough Listen signals of interest
-- **Claims.** 59 narrowband signals of interest from nine families of papers:
+- **Items.** 59 narrowband signals of interest from nine families of papers, from a curated list that is not
+  exhaustive:
   - Ma et al. 2023's eight ML signals;
   - BLC1;
   - candidates from Enriquez 2017, Price 2020, Traas 2021, Franz 2022, Siemion 2013, Gajjar 2021 and Painter 2024.
@@ -60,24 +93,25 @@ Their latest follow-up calls it unproven, with a technological origin not suppor
   data. Post-outcome bug fixes are disclosed (A5, A6).
 - **Verdicts.**
   - 23 RFI SECURE, 8 RFI LIKELY, 6 UNEXPLAINED.
-  - 28 had a turboSETI hit near the published frequency, and 26 of those triggered an interference indicator.
-    These are rule outputs, not 26 identified transmitters.
+  - 28 had a turboSETI hit near the published frequency. 26 of those triggered an interference indicator (22
+    SECURE; 4 LIKELY on the band test alone). These are rule outputs, not 26 identified transmitters.
   - BLC1 is RFI SECURE: there are peaks near the companions Sheikh et al. 2021 predicted.
   - P20-02: a post-hoc check finds a line at nearly the same frequency on another star five weeks later, in every
     scan including the OFF ones. That "strongly favours local interference".
   - UNEXPLAINED "means this battery found no interference indicator".
 - **Limits.**
-  - As run, the pipeline found 0 of 1,235 injected signals at setigen S/N 8–25 and 124 of 301 at S/N 50.
+  - As run (the ON-only injection grid, run A), the pipeline found 0 of 1,235 injected signals at setigen S/N 8–25
+    and 124 of 301 at S/N 50. The release says "this is about our configuration, not turboSETI in general".
   - The fresh re-search of 33 random archive windows did not validate ("method not validated", not "nothing there").
 - **Credit.** Breakthrough Listen for the open archive, and the original authors. Margot et al. 2023 and Sheikh et
   al. 2021 for the earlier checks.
 
-### Infrared excess: the December technosignature claims
-- **Claims.**
+### Infrared excess: the December technosignature-framed objects
+- **Items.**
   - Farouk Elghamry (pharaouk): ELG-1–5.
-  - Paul Barbaste: Hestia-1, Hestia-2.
+  - Paul Barbaste: Hestia-1, whose finder favours natural dust, and Hestia-2.
   - Suazo et al. 2024 (MNRAS 531, 695): Hephaistos A–J.
-  - Tim Lehmann.
+  - Tim Lehmann, who attributes the object to a background galaxy.
   - Sahin Torlakcik / Dyson Atlas: CoRoT-102631100.
   - chiefofautism: four stars and WISE J1258+2725, relayed from posts on X. Their technosignature framing is not
     verified, because the posts were not read.
@@ -89,44 +123,56 @@ Their latest follow-up calls it unproven, with a technological origin not suppor
   - NEOWISE variability;
   - radio;
   - catalogues.
+- **Disclosures in the release.**
+  - The freeze did not cover the code.
+  - One change (the radio epoch fix, Hephaistos-A SECURE → LIKELY) came after that verdict was seen.
+  - The lane owner wrote a Skydex vetting note (#113) for the Hephaistos list.
 - **Controls, run first.** 6/6 known debris disks reproduced, and 5 of 6 get UNEXPLAINED. 0/20 plain stars gave a
-  false excess. The hot dust-obscured galaxy was flagged.
+  false excess (W3 only; not a clean hold-out). The hot dust-obscured galaxy was flagged.
 - **Verdicts.** 5 no excess, 1 SECURE (chief-4), 9 LIKELY, 9 UNEXPLAINED by contamination.
-- **Post hoc.** For ELG-1, ELG-4 and Hestia-2 nothing in the battery found a contaminant.
+- **Post hoc.**
+  - For ELG-1, ELG-4 and Hestia-2 nothing in the battery found a contaminant. ELG-4 and Hestia-2 are saturated in
+    Legacy optical, so the residual-image check is uninformative for them.
+  - The Lehmann object, one of the 9 UNEXPLAINED, has an unmodelled extended source in the Legacy residual image.
+    The release's prediction that it would show as a galaxy blend failed, because that galaxy is missing from the
+    Legacy catalogue.
 - **The claimant's own revisions.** pharaouk withdrew ELG-2 and ELG-3, and now describes ELG-1 as a warm
-  debris-disk candidate, "not a Dyson sphere". For ELG-4, his README calls a warm circumstellar debris disk "the
+  debris-disk candidate, "not a Dyson sphere". For ELG-4, their README calls a warm circumstellar debris disk "the
   leading natural interpretation".
-- **A failed prediction.** We predicted the Lehmann object would show as a galaxy blend. It did not, because the
-  galaxy is missing from the Legacy catalogue.
-- **Credit.** As listed above; the record names every finder.
 
 ### Interstellar object: 3I/ATLAS (and ʻOumuamua)
-- **Claims.** Hibberd, Crowl & Loeb 2025, and Loeb (L4, quoted secondhand via J. Wright).
+- **Claims.** That 3I may be an artificial object: Hibberd, Crowl & Loeb 2025, and Loeb (L4, quoted secondhand via
+  J. Wright).
 - **Method.**
   - An orbit fit from public MPC astrometry with non-gravitational (NG) terms.
   - Controls: 2I/Borisov, C/2023 A3, 2024 YR4, Apophis.
   - A rocket-effect size test.
   - Monte Carlo checks of the probability claims.
 - **Results.**
-  - 3I needs an NG acceleration: residuals fall from 1.29″ to 0.77″ over 8,195 observations. The size, 6.0 × 10⁻⁷
-    m/s² at perihelion, is inside the range the measured water production predicts. That is "a weak test of size
-    only".
+  - 3I needs an NG acceleration: residuals fall from 1.29″ to 0.77″ over 8,195 observations. Whether the frozen rule
+    calls it "detected" depends on how biased 10-day bins are counted.
+  - A1 = 4.37 × 10⁻⁸ au/d², moving between 3.1 and 4.4 with the weighting choice.
+  - The size, 6.0 × 10⁻⁷ m/s² at perihelion, is inside the range the measured water production predicts. That is "a
+    weak test of size only".
   - "No outgassing" is contradicted by JWST and SOHO gas rates. "Too large" is contradicted by the HST nucleus
-    radius of 1.3 km.
+    radius, 1.3 ± 0.2 km for an assumed albedo of 0.04.
   - The method gate was not validated: the bright comet C/2023 A3 failed the frozen detection rule.
   - For ʻOumuamua the cause stays open.
 - **Credit.** The claimants above, and the MPC and JPL data.
 
-### Optical laser line: TYC 5808-328-1 at 865.68 nm (reviewed by others)
+### Optical line: TYC 5808-328-1 at 865.68 nm (reviewed by others)
 - **Claim.** Cameron Buccellato (Skydex PR #975, status "candidate"): two Gaia DR4 RVS spikes, 46.8 d apart in late
   2016.
-- **Our lanes did not analyse it.** This row summarises the public Skydex follow-ups, at commit ad10a76:
+- **Our lanes did not analyse it.** This section summarises the public Skydex follow-ups, at commit ad10a76:
   - Craig Vander Galien: the spikes reproduce, the significance does not (3.11% against a 0.1% threshold).
   - Joshua Wolk: 3.09%, and 4.73–10.3% under other match rules; DR3 shows elevated uncertainty at the same
     wavelength.
-  - Siam Siraji: refutes (Venus stray light and the RVS spike background).
-  - Varun Mathur, latest version: "unproven", "a technological origin is not supported". The only exact atomic
-    match is the Ne I calibration-lamp line.
+  - Siam Siraji: refutes (Venus stray light for one spike, the RVS spike background for the other).
+  - Varun Mathur, latest version:
+    - Venus is unlikely to explain the spike itself, which disagrees with Siraji on that point;
+    - a one- or two-CCD cosmic-ray hit remains the simplest instrumental explanation;
+    - "the transient is unproven and a technological origin is not supported";
+    - the only exact atomic match is the Ne I calibration-lamp line.
 - **Credit.** The finder and all five follow-up authors.
 
 ### Our own laser-line search: DESI DR1 single exposures
@@ -136,8 +182,9 @@ Their latest follow-up calls it unproven, with a technological origin not suppor
   - "No compelling evidence of a technosignature."
   - The chain leaves 81 unexplained lines on 80 stars against about 19 expected from the sky fibers. The excess is
     concentrated in three backup-program exposures and in the faintest targets.
-  - Four lines repeat in a second exposure, all on faint targets with low S/N. They are unexplained narrow-line
-    candidates that need follow-up spectra. The release says "we do not call them laser candidates".
+  - Four lines repeat in a second exposure, all on faint targets with low S/N, and one is marginal. They are
+    unexplained narrow-line candidates that need follow-up spectra. The release says "we do not call them laser
+    candidates".
 - **Prior work.** Keck and APF searches (Reines & Marcy; Tellis & Marcy; Zuckerman et al.); C. C. Norton's
   seti-tools; trimcrae/Seti.
 
@@ -145,27 +192,28 @@ Their latest follow-up calls it unproven, with a technological origin not suppor
 - **What was searched.** The whole ZTF DR23 objects table (7,568,652,529 rows), for stars that fade by at least
   1 mag in two bands for 10 days or more, at |b| ≥ 10°.
 - **Result.**
-  - One new candidate, ZTF21aatsofn (Gaia DR4 1842873159934811136): flat from 2014 to 2020, then fading by up to
-    2.4 mag in g and 2.8 mag in r since 2021.
+  - One new candidate, ZTF21aatsofn (Gaia DR4 1842873159934811136). It was flat from 2014 to 2020.
+  - Since 2021 its yearly median g is 0.56 to 1.30 mag below the old baseline, with single points 2.4 mag (g) and
+    2.8 mag (r) below it.
   - Its nature is undetermined (dust passing in front, or a fading blue component) and it needs a spectrum.
   - The other 103 survivors are explained.
-- **Framing.** This lane never framed its candidate as a technosignature. Its own release says not to call it a
-  megastructure. It is here because dimming searches are one of the ways people look for large structures.
+- **Framing.** This lane never framed its candidate as a technosignature, and its release says not to call it a
+  megastructure.
 
 ### Biosignatures: K2-18b
-Our seti-bio-iso lane is re-analysing the DMS/DMDS claim. It had not released a result when this audit was
-written, so nothing is quoted.
+Our seti-bio-iso lane lists a re-analysis of the DMS/DMDS claim as in progress. Nothing had been released when this
+audit was written, so nothing is quoted and nothing was checked here.
 
 ## How each method looks, and what our searches covered
 
 | method | what it can detect | sensitivity, from our records | what our search covered |
 |---|---|---|---|
-| Radio narrowband | a radio signal far narrower than any natural source, drifting in frequency with the transmitter's motion | our configuration of turboSETI with BL's event filter: 0 of 1,235 injected signals at setigen S/N 8–25, 124 of 301 at S/N 50. "This is about our configuration, not turboSETI in general" | the 37 published signals of interest with public data (GBT and Parkes), plus 33 random archive windows (method not validated) |
-| Optical/IR laser lines | an unresolved emission line in a star's spectrum, the kind a continuous laser pointed at us would leave | 90% detector-level recovery (relative to the plateau) from line fluxes of 3.2 × 10⁻¹⁶ erg/s/cm²; about a third of strong stellar lines survive the tested vetoes, and no whole-chain completeness is claimed. Nominal median transmitter power 2.0–3.6 MW for a diffraction-limited 10 m laser at the median 586 pc; 21–120 kW within 100 pc | 249 random DESI DR1 exposures, 1,001,833 target spectra, R ≈ 2,000–5,000 |
-| Infrared excess (Dyson-style waste heat) | mid-infrared light above a star's photosphere. Warm dust gives the same signature, and broadband photometry cannot tell them apart | excess called at χ ≥ 5 in WISE W3 (or W4 with good quality); 0 of 20 plain stars gave a false excess (W3 only); B2 deblend needs Legacy coverage, and saturated stars weaken it | the 24 technosignature-framed claims and 8 natural-dust claims; our own sky search (Phase 2) has not been run |
-| Transit / dimming (megastructure-style) | a star that fades deeply and irregularly | 77–98% of injected 1.5–3 mag fades lasting 30–300 days are recovered when ZTF samples them; about half overall for hosts brighter than r = 18, few for fainter hosts | all of ZTF DR23 at \|b\| ≥ 10° (45,722 stars evaluated or decided); the Galactic plane not searched |
+| Radio narrowband | a radio signal far narrower than known natural sources, drifting in frequency with the transmitter's motion | our configuration of turboSETI with BL's event filter, ON-only grid (run A): 0 of 1,235 injected signals at setigen S/N 8–25, 124 of 301 at S/N 50. The release says this is about its configuration, not turboSETI in general | the 37 published signals of interest with public data (GBT and Parkes), plus 33 random archive windows (method not validated) |
+| Optical/IR laser lines | an unresolved emission line in a star's spectrum, the kind a continuous laser pointed at us would leave | 90% detector-level recovery (relative to the plateau; the z camera alone never reaches it) from line fluxes of 3.2 × 10⁻¹⁶ erg/s/cm²; about a third of strong stellar lines survive the tested vetoes, and no whole-chain completeness is claimed. Nominal median transmitter power 2.0–3.6 MW for a diffraction-limited 10 m laser at the median 586 pc; 21–120 kW within 100 pc | 249 random DESI DR1 exposures, 1,001,833 target spectra, R ≈ 2,000–5,000 |
+| Infrared excess (Dyson-style waste heat) | mid-infrared light above a star's photosphere. Warm dust gives the same signature, and broadband photometry cannot tell them apart | excess called at χ ≥ 5 in WISE W3 (or W4 with good quality); 0 of 20 plain stars gave a false excess (W3 only, not a clean hold-out); the deblend test needs Legacy coverage, and saturated stars weaken it | the 24 technosignature-framed objects and 8 natural-dust claims; our own sky search (Phase 2) has not been run |
+| Transit / dimming | a star that fades deeply and irregularly | 77–98% of injected 1.5–3 mag fades lasting 30–300 days are recovered when ZTF samples them; about half overall for hosts brighter than r = 18, few for fainter hosts | all of ZTF DR23 at \|b\| ≥ 10° (45,722 stars evaluated or decided); the Galactic plane not searched |
 | Biosignatures | gases in an exoplanet atmosphere that, on Earth, mainly come from life | no released number | K2-18b re-analysis in progress |
-| Interstellar objects | a push on the orbit that gravity and outgassing cannot explain | 3I's NG terms measured (A1 = 4.37 × 10⁻⁸ au/d², moving between 3.1 and 4.4 with the weighting); method gate not validated (one positive control failed) | 3I/ATLAS and 1I/ʻOumuamua, with four control objects, from public MPC astrometry |
+| Interstellar objects | a non-gravitational push on the orbit, to compare with what outgassing can give | 3I's NG terms measured (A1 = 4.37 × 10⁻⁸ au/d², moving between 3.1 and 4.4 with the weighting); method gate not validated (one positive control failed) | 3I/ATLAS and 1I/ʻOumuamua, with four control objects, from public MPC astrometry |
 
 ## What all of this is and isn't
 

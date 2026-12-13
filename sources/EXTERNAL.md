@@ -28,7 +28,7 @@ Repository github.com/macrogrants/skydex, commit ad10a762f53cb14bb93206249a18d04
     says Venus stray light is unlikely to explain the spike itself, and that a one- or two-CCD cosmic-ray hit
     remains the simplest instrumental explanation. Its conclusion: "the transient is unproven and a technological
     origin is not supported". The only exact atomic match is the Ne I calibration-lamp line.
-- **Not located.** The orchestrator mentioned a later cosmic-ray update by the finder himself. This audit could not
+- **Not located.** The orchestrator mentioned a later cosmic-ray update by the finder. This audit could not
   locate it in the Skydex repository at the commit above, so it is not used.
 
 ## pharaouk/elg-discoveries
