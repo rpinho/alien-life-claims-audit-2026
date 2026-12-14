@@ -1,0 +1,15 @@
+{
+ "title": "Are we alone? An audit of the alien-life claims and candidate signals our lanes checked, 12-13 December 2026",
+ "version": "1.1",
+ "description_prefix": "<p><b>Version 1.1 (14 December 2026), correction.</b> A prior-art re-review found four problems, fixed here. (1) Scope: the old title, \"every alien-life claim and candidate signal we checked\", read wider than the work. The audit covers only the items checked on 12-13 December 2026; it does not cover pulsars, fast radio bursts, IM1, Venus phosphine, Mars methane, the Wow! signal, Boyajian's Star, K2-18b beyond \"in progress\", or our later releases on related questions. (2) Suazo et al. 2024 (MNRAS 531, 695) reports 7 candidates, our Hephaistos A-G; H, I and J come from the list Skydex carries, not from that paper. (3) Doubling Loeb's 0.2% ecliptic figure by counting either sense of orbit (0.35% at 3I's 4.76 degrees) had already been stated by Adam Hibberd, first author of the 0.2% paper, (i4is, 26 November 2025); S. Novella had remarked that the figure includes the retrograde direction and gave a different, band-based 2.7% (July 2025); he did not propose the doubling. (4) The methods survey and verdict scheme cover ground first covered by the NASA Technosignatures Workshop report (2018), Wright et al. 2022, the CoLD scale (Green et al. 2021) and Rio 2.0 (Forgan et al. 2018), now cited. No verdict or count changed.</p>\n",
+ "description_replace": [
+  [
+   "An audit of every alien-life claim and candidate signal our open-science lanes checked in December 2026,",
+   "An audit of the alien-life claims and candidate signals our open-science lanes checked on 12-13 December 2026,"
+  ],
+  [
+   "<p><b>None held up</b> as evidence",
+   "<p><b>None of these held up</b> as evidence"
+  ]
+ ]
+}

@@ -26,6 +26,11 @@ External records are in `sources/EXTERNAL.md`.
 | 865.68 nm claim and follow-ups (3.11%, 3.09%, 4.73–10.3%, Siraji refutes, Mathur "unproven ... not supported", Ne I) | `EXTERNAL.md` (Skydex commit ad10a76) |
 | K2-18b: in progress, not released | `EXTERNAL.md` |
 | "Not peer-reviewed"; AI agents under Ricardo's direction; blind AI referees | each repo's README ("What this is and isn't" or equivalent) |
+| v1.1: Suazo et al. 2024 has 7 candidates; A–G Gaia DR3 IDs in the paper, H–J not | arXiv:2405.02927 (MNRAS 531, 695), Gaia IDs in `technosignature-claims-scorecard-2026` targets |
+| v1.1: Hibberd (first author of arXiv:2507.12213) doubling of 0.2%; 0.39% from `interstellar-orbit-check/REPORT.md` §5.5 | https://i4is.org/3i-atlas-in-plane-language/ (2025-11-26) |
+| v1.1: Novella's retrograde remark and 2.7% band count | https://theness.com/neurologicablog/avi-loeb-and-the-alien-technology-hypothesis/ (2025-07-22) |
+| v1.1: DOI badge and LAUNCH_FACTS now use the all-versions DOI 10.5281/zenodo.25153151 | Zenodo concept record |
+| v1.1: prior frameworks | arXiv:1812.08681; arXiv:2203.10899; doi:10.1038/s41586-021-03804-9; doi:10.1017/S1473550418000162 |
 
 **Counts made in this file, not copied from any record:**
 - 89 = 59 + 24 + 6 published claims gathered.

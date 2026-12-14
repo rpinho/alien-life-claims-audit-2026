@@ -1,9 +1,13 @@
-# Are we alone? An audit of every alien-life claim and candidate signal our open-science lanes checked, December 2026
+# Are we alone? An audit of the alien-life claims and candidate signals our open-science lanes checked, 12-13 December 2026
+
+**Correction (v1.1, 14 December 2026):** the scope is narrowed in the title, the Hephaistos credit is fixed (Suazo et al.
+2024 has 7 candidates, A–G), the either-sense 3I alignment figure is credited to Hibberd (and Novella's retrograde remark), and the prior
+frameworks are cited. See "Prior frameworks" and "What this audit does not cover" below. No verdict or count changed.
 
 "Are we alone in the galaxy? Are we alone in the universe? It's the million-dollar question, and it's good that
 people are trying." (Ricardo Pinho)
 
-In one week of December 2026, our open-science lanes checked three kinds of public item:
+On 12-13 December 2026, our open-science lanes checked three kinds of public item:
 - candidate radio signals;
 - infrared-excess objects framed as possible waste heat;
 - the suggestion that an interstellar object may be artificial.
@@ -85,7 +89,7 @@ follow-up calls it unproven, with a technological origin not supported.
 |---|---|---|---|
 | Radio narrowband (Breakthrough Listen signals of interest) | 59 gathered, 37 scored | 23 RFI SECURE, 8 RFI LIKELY (band test alone), 6 UNEXPLAINED. Of the 6: P20-02 and P24-02 were already called interference by their own authors, and a post-hoc check strongly favours local interference for P20-02. 4 (MLc8, P20-09, P24-03, P24-05) were not re-detected by turboSETI, with sensitivity unknown; a secondary track check sees power near three of them (noted, not scored); MLc8 was also called interference by Margot et al. 2023. 22 not scored (18 no public data found, 3 not run, 1 missed). Three verdicts move with the frozen default OFF threshold, seven if a recurrence must match the drift | [10.5281/zenodo.25146855](https://doi.org/10.5281/zenodo.25146855) |
 | Infrared excess (projects framed around Dyson-style waste heat) | 24 | 5 no excess at the 5σ threshold, 1 natural explanation SECURE, 9 LIKELY (a soft flag only, no contaminant shown), 9 UNEXPLAINED by contamination (warm dust is the default explanation) | [10.5281/zenodo.25147066](https://doi.org/10.5281/zenodo.25147066) |
-| Interstellar object (claims that 3I/ATLAS may be artificial) | 6 | 2 contradicted by published measurements (no outgassing; too large); 1 the right size for outgassing (propulsion; a weak test); 1 untestable as quoted (mass loss); 2 probability numbers recomputed (alignment reproduced at 0.2% retrograde-only, 0.35% either sense; planet approaches tested with a different statistic). The method gate was not validated | [10.5281/zenodo.25140778](https://doi.org/10.5281/zenodo.25140778) |
+| Interstellar object (claims that 3I/ATLAS may be artificial) | 6 | 2 contradicted by published measurements (no outgassing; too large); 1 the right size for outgassing (propulsion; a weak test); 1 untestable as quoted (mass loss); 2 probability numbers recomputed (alignment reproduced at 0.2% retrograde-only, 0.35% either sense, a doubling Hibberd had already stated; planet approaches tested with a different statistic). The method gate was not validated | [10.5281/zenodo.25140778](https://doi.org/10.5281/zenodo.25140778) |
 | Optical line (Gaia DR4 865.68 nm, TYC 5808-328-1) | 1 | reviewed by others on Skydex, not by our lanes: the spikes reproduce, the significance does not (3.11% chance rate against a 0.1% threshold); the latest follow-up calls it unproven, technological origin not supported | Skydex finding (no DOI) |
 | Our own laser-line search (DESI DR1) | 1,001,833 spectra searched | "No compelling evidence of a technosignature". 81 unexplained lines against about 19 expected from sky fibers, concentrated in three exposures and the faintest targets. 4 lines repeat on faint targets ("we do not call them laser candidates"; one is marginal) | [10.5281/zenodo.25151007](https://doi.org/10.5281/zenodo.25151007) |
 | Our own dimming search (ZTF DR23) | 7,568,652,529 rows searched | 1 new fading star (ZTF21aatsofn), nature undetermined, needs a spectrum. Never framed by its lane as a technosignature | [10.5281/zenodo.25142129](https://doi.org/10.5281/zenodo.25142129) |
@@ -121,7 +125,9 @@ follow-up calls it unproven, with a technological origin not supported.
 - **Items.**
   - Farouk Elghamry (pharaouk): ELG-1–5.
   - Paul Barbaste: Hestia-1, whose finder favours natural dust, and Hestia-2.
-  - Suazo et al. 2024 (MNRAS 531, 695): Hephaistos A–J.
+  - Suazo et al. 2024 (MNRAS 531, 695): Hephaistos A–G, the paper's 7 candidates (Gaia DR3 IDs checked against it).
+  - Hephaistos H, I and J: not in Suazo et al.; they come from the Hephaistos list Skydex carries
+    (`spherex-hephaistos`). Earlier versions of this file credited all ten to Suazo et al.
   - Tim Lehmann, who calls the object a false positive.
   - Sahin Torlakcik / Dyson Atlas: CoRoT-102631100.
   - chiefofautism: four stars and WISE J1258+2725, relayed from posts on X. Their technosignature framing is not
@@ -171,7 +177,12 @@ follow-up calls it unproven, with a technological origin not supported.
     radius, 1.3 ± 0.2 km for an assumed albedo of 0.04.
   - The method gate was not validated: the bright comet C/2023 A3 failed the frozen detection rule.
   - For ʻOumuamua the cause stays open.
-- **Credit.** The claimants above, and the MPC and JPL data.
+- **Credit.** The claimants above, and the MPC and JPL data. The either-sense doubling of the 0.2% alignment figure
+  had already been stated by Adam Hibberd, first author of the 0.2% paper (arXiv:2507.12213; i4is, "3I/ATLAS in
+  Plane Language", 26 November 2025). S. Novella (NeuroLogica, 22 July 2025) noted that Loeb's figure includes the
+  retrograde direction and argued for a band-based 2.7%. What is new in the release is the either-sense figure
+  under a modelled stellar-velocity population (0.39%, its REPORT §5.5) and the conditional planet-approach Monte
+  Carlo.
 
 ### Optical line: TYC 5808-328-1 at 865.68 nm (reviewed by others)
 - **Claim.** Cameron Buccellato (Skydex PR #975, status "candidate"): two Gaia DR4 RVS spikes, 46.8 d apart in late
@@ -228,6 +239,31 @@ audit was written, so nothing is quoted and nothing was checked here.
 | Biosignatures | gases in an exoplanet atmosphere that, on Earth, mainly come from life | no released number | K2-18b re-analysis in progress |
 | Interstellar objects | a non-gravitational push on the orbit, to compare with what outgassing can give | 3I's NG terms measured (A1 = 4.37 × 10⁻⁸ au/d², moving between 3.1 and 4.4 with the weighting); method gate not validated (one positive control failed) | 3I/ATLAS and 1I/ʻOumuamua, with four control objects, from public MPC astrometry |
 
+## Prior frameworks
+
+The methods survey above and the verdict scheme (held up, SECURE, LIKELY, UNEXPLAINED) cover ground that earlier work
+covered first:
+- NASA Technosignatures Workshop Participants 2018, "NASA and the Search for Technosignatures", arXiv:1812.08681:
+  a survey of technosignature methods and their reach.
+- Wright et al. 2022, "The Case for Technosignatures", ApJL 927, L30 (arXiv:2203.10899).
+- Green et al. 2021, "Call for a framework for reporting evidence for life beyond Earth", Nature 598, 575
+  (doi:10.1038/s41586-021-03804-9): the Confidence of Life Detection (CoLD) scale.
+- Forgan et al. 2018 (online; print 2019), "Rio 2.0: revising the Rio scale for SETI detections", International
+  Journal of Astrobiology 18, 336 (doi:10.1017/S1473550418000162).
+
+Our labels were made per lane, without reference to these, and are not mapped to CoLD or Rio 2.0 levels.
+
+## What this audit does not cover
+
+It covers the items above, from releases made on 12-13 December 2026, and nothing else. It does not cover:
+- well-known claims our lanes did not check for this audit: pulsars (including LGM-1), fast radio bursts (including
+  the Hippke et al. 2015 dispersion-measure steps), the IM1 meteor, Venus phosphine, Mars methane, the Wow! signal,
+  Boyajian's (Tabby's) Star, and K2-18b beyond "in progress";
+- our own releases on related questions made after this audit, for example pulsar-spinup-census-2026,
+  nanograv-15yr-beacon-search-2026, jpl-sbdb-hyperbolic-nongrav-2026, asteroid-area-to-mass-census-2026,
+  kepler-bright-f-dippers-2026, exotica-multimessenger-audit-2026 and the Venus phosphine and Mars methane
+  repositories under the same GitHub account. Their verdicts are in their own records, not summarised here.
+
 ## What all of this is and isn't
 
 - **Not peer-reviewed.** Each release was checked by blind AI referees in a clean room. No human expert reviewed
@@ -235,5 +271,5 @@ audit was written, so nothing is quoted and nothing was checked here.
 - **The lanes' work.** AI agents did the analysis under Ricardo Pinho's direction.
 - **The claimants.** They did the hard part, putting their findings in public where anyone can check them. Several
   revised their own claims as the evidence came in.
-- **Scope.** This file only covers what our lanes checked in December 2026. It is not a census of SETI, and it says
-  nothing about the sky outside these searches.
+- **Scope.** This file only covers what our lanes checked on 12-13 December 2026 (see "What this audit does not
+  cover"). It is not a census of SETI, and it says nothing about the sky outside these searches.
